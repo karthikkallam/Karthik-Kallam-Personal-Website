@@ -33,7 +33,7 @@ function Home({ theme }) {
       <div className="home">
         <div className="home-header" data-aos="fade-up">
           <h1>Karthik Kallam</h1>
-          <p className="centered-title">Software Engineer | Computer Scientist</p>
+          <p className="centered-title">Software Engineer | Computer Science & Statistics</p>
         </div>
 
         {/* Social Links */}
@@ -44,17 +44,21 @@ function Home({ theme }) {
           <a href="https://github.com/karthikkallam" className="home-link" ref={githubRef}>
             <img src={githubLogo} alt="GitHub Logo" className="link-logo" />
           </a>
-          <a href="https://www.linkedin.com/in/karthik-kallam-057a66191/" target="_blank" rel="noopener noreferrer" className="home-link" ref={linkedinRef}>
+          <a href="https://www.linkedin.com/in/karthikkallam" target="_blank" rel="noopener noreferrer" className="home-link" ref={linkedinRef}>
             <img src={linkedinLogo} alt="LinkedIn Logo" className="link-logo" />
           </a>
         </div>
 
         {/* Work Experience */}
-        <div className="work-item" data-aos="fade-right">
-          <img src={TCIImage} alt="TCI Logo" className="company-logo" />
-          <div className="work-details">
-            <p className="company-name">Technology Consultants Incorporated</p>
-            <p className="job-title">Software Engineer Intern</p>
+        <div className="work-experience-section" data-aos="fade-up">
+          <h3>Experience</h3>
+          <div className="work-item" data-aos="fade-right">
+            <img src={TCIImage} alt="TCI Logo" className="company-logo" />
+            <div className="work-details">
+              <p className="company-name">Technology Consultants Incorporated</p>
+              <p className="job-title">Software Engineer Intern</p>
+              <p className="work-date">May 2024 — Aug 2024</p>
+            </div>
           </div>
         </div>
 
@@ -69,25 +73,28 @@ function Home({ theme }) {
             techList={[
               'React',
               'NextJS',
-              'HTML',
-              'Vite',
+              'TypeScript',
               'JavaScript',
+              'HTML',
               'CSS',
+              'Vite',
               'Angular',
               'NodeJS',
               'Express',
-              'MySQL',
-              'SQL',
-              'Python',
+              'FastAPI',
               'Flask',
+              'Python',
               'Pytorch',
-              'Rust',
+              'SQL',
+              'PostgreSQL',
+              'Docker',
               'Git',
-              'Unity',
-              'C#',
-              'R',
               'C++',
               'Java',
+              'C#',
+              'Unity',
+              'R',
+              'Rust',
             ]}
           />
         </div>

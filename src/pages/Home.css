@@ -42,20 +42,32 @@
   transform: scale(1.1);
 }
 
+.work-experience-section {
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+.work-experience-section h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
 .work-item {
   display: flex;
   align-items: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
   background-color: #222;
-  padding: 1rem;
+  padding: 1.25rem 1.5rem;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .company-logo {
-  width: 100px;
+  width: 80px;
   height: auto;
-  margin-right: 3rem;
+  margin-right: 2rem;
 }
 
 .work-details {
@@ -67,12 +79,18 @@
 .company-name {
   font-weight: bold;
   font-size: 1rem;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.2rem;
 }
 
 .job-title {
-  font-size: 1.1rem;
+  font-size: 1rem;
   color: #b0b0b0;
+  margin-bottom: 0.15rem;
+}
+
+.work-date {
+  font-size: 0.85rem;
+  color: #888;
 }
 
 .tech-heading {

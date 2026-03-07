@@ -2,24 +2,24 @@ import React from 'react';
 import './AboutMe.css';
 import { motion } from 'framer-motion';
 
-
-/* Not using this AboutMe tab, for simplicity on the website and more straight forward deseign, decided that I should get rid of this. Also I have experience with too many different programming languages where it would be difficult to have them all listed here */
 const skills = [
-  { name: 'Python', proficiency: 90 },
-  { name: 'Unity', proficiency: 85 },
-  { name: 'C#', proficiency: 85 },
-  { name: 'SQL', proficiency: 80 },
+  { name: 'Python', proficiency: 92 },
+  { name: 'JavaScript / TypeScript', proficiency: 88 },
+  { name: 'SQL / PostgreSQL', proficiency: 85 },
+  { name: 'React / Next.js', proficiency: 85 },
+  { name: 'C# / Unity', proficiency: 85 },
   { name: 'Java', proficiency: 80 },
-  { name: 'R', proficiency: 70 },
-  { name: 'C++', proficiency: 65 },
+  { name: 'C++', proficiency: 75 },
+  { name: 'R', proficiency: 72 },
+  { name: 'Docker', proficiency: 70 },
 ];
 
 function AboutMe() {
   return (
     <motion.div className="about-me" data-aos="fade-up" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 2 }}>
       <h2>About Me</h2>
-      <p>Hi, I'm Karthik Kallam, a software engineer in my third year of college. I love solving complex problems and creating impactful software solutions. My academic journey and internship experiences have helped me build a solid foundation in software engineering, data analysis, and teamwork.</p>
-      
+      <p>Hi, I'm Karthik Kallam — a senior at The Ohio State University studying Computer Science & Engineering and Statistics. I'm passionate about building software that solves real problems, from full-stack web apps and quantitative finance tools to AI-driven systems. My background spans software engineering internships, algorithmic trading, data analysis research, and game development.</p>
+
       <h3>Skills</h3>
       <div className="skills-section" data-aos="fade-left">
         {skills.map((skill, index) => (
@@ -37,14 +37,15 @@ function AboutMe() {
 
       <h3>Timeline</h3>
       <div className="timeline" data-aos="fade-right">
-        <p><strong>2026 (Expected)</strong> - Bachelor of Science in Computer Science and Engineering, The Ohio State University</p>
-        <p><strong>May 2024 - Aug 2024</strong> - Software Engineer Intern, Technology Consultants Incorporated</p>
-        <p><strong>2023 - Present</strong> - Game Developer, Unity Projects</p>
-        <p><strong>2021 - Present</strong> - Lead Tutor, Coding Summer Camp</p>
+        <p><strong>2026 (Expected)</strong> - B.S. Computer Science & Engineering + Statistics, The Ohio State University</p>
+        <p><strong>Apr 2025</strong> - Competed in IMC Prosperity 3 Global Trading Challenge — built algorithmic trading strategies in Python with Bayesian optimization</p>
+        <p><strong>May 2024 — Aug 2024</strong> - Software Engineer Intern, Technology Consultants Incorporated</p>
+        <p><strong>2023 — Present</strong> - Game Developer, Unity Projects</p>
+        <p><strong>2021 — Present</strong> - Lead Tutor, Coding Summer Camp</p>
       </div>
 
       <h3>Interests</h3>
-      <p>Outside of coding, I am an avid gamer and chess player. I enjoy creating games in Unity, playing strategy games, and mentoring others to develop their programming skills. I also have a keen interest in statistical analysis, which has helped me work on research projects related to data-driven solutions.</p>
+      <p>Outside of coding, I'm an avid gamer and chess player. I enjoy creating games in Unity, competing in algorithmic trading challenges, and mentoring others in programming. I have a strong interest in quantitative finance, statistical modeling, and building data-driven tools that help people make better decisions.</p>
     </motion.div>
   );
 }

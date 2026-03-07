@@ -9,7 +9,7 @@ function Contact() {
       <p>If you would like to get in touch, feel free to reach out via email or connect with me on LinkedIn:</p>
       <div className="contact-links">
         <a href="mailto:kallamkkr@gmail.com" className="contact-link">Email: kallamkkr@gmail.com</a>
-        <a href="https://www.linkedin.com/in/karthik-kallam-057a66191/" target="_blank" rel="noopener noreferrer" className="contact-link">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/karthikkallam" target="_blank" rel="noopener noreferrer" className="contact-link">LinkedIn</a>
       </div>
     </motion.div>
   );

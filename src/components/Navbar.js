@@ -11,7 +11,7 @@ function Navbar() {
           sequence={[
             "Karthik Kallam", 3000,
             "Software Engineer", 3000,
-            "Game Developer & Chess Enthusiast", 3000
+            "CS & Statistics @ Ohio State", 3000,
           ]}
           wrapper="p"
           cursor={true}
