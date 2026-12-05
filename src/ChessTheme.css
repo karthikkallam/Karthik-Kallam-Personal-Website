@@ -1,0 +1,252 @@
+body.chess-theme {
+  --chess-paper: #f3efe5;
+  --chess-surface: #fbf8ef;
+  --chess-ink: #203329;
+  --chess-green: #1c372d;
+  --chess-muted: #536254;
+  --chess-line: #cbc6b4;
+  --chess-brass: #785024;
+  --chess-serif: Georgia, 'Times New Roman', serif;
+  --background-color: var(--chess-paper);
+  --text-color: var(--chess-ink);
+  --highlight-color: var(--chess-brass);
+  --nav-footer-bg-color: var(--chess-green);
+  --theme-card-bg-color: var(--chess-surface);
+  --theme-card-text-color: var(--chess-ink);
+  --theme-card-hover-bg-color: #e9eee2;
+  --theme-card-hover-text-color: var(--chess-ink);
+  --theme-border-color: var(--chess-line);
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 0%, #e5e8db, transparent 52rem), var(--chess-paper);
+  color: var(--chess-ink);
+}
+
+.chess-theme h1,
+.chess-theme h2,
+.chess-theme h3 {
+  color: var(--chess-ink);
+  font-family: var(--chess-serif);
+  text-shadow: none;
+}
+
+.chess-theme a { color: var(--chess-green); }
+.chess-theme a:hover { color: var(--chess-brass); }
+
+.chess-theme :where(a, button):focus-visible {
+  outline: 2px solid var(--chess-brass);
+  outline-offset: 4px;
+}
+
+body.chess-theme [data-aos][data-aos] {
+  opacity: 1;
+  transform: none;
+  transition: none;
+  pointer-events: auto;
+}
+
+.chess-theme .navbar {
+  gap: 0.55rem 1.5rem;
+  padding-inline: max(1.25rem, calc((100% - 960px) / 2));
+  background-color: var(--chess-green);
+  color: var(--chess-paper);
+  border-bottom: 2px solid #aa8955;
+}
+
+.chess-theme .navbar .chess-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  color: var(--chess-paper);
+  font: 600 1.18rem var(--chess-serif);
+  white-space: nowrap;
+}
+
+.chess-brand-piece {
+  display: grid;
+  width: 1.9rem;
+  height: 1.9rem;
+  place-items: center;
+  border: 1px solid #b6a275;
+  border-radius: 4px;
+  color: #e1c58d;
+  font-size: 1.2rem;
+}
+
+.chess-theme .navbar .nav-links a { color: #e1e8dd; }
+.chess-theme .navbar .nav-links a:hover,
+.chess-theme .navbar .nav-links a[aria-current='page'] {
+  color: #f7daa4;
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+}
+
+.chess-theme .navbar a:focus-visible { outline-color: #f7daa4; }
+
+.chess-theme .home {
+  align-items: stretch;
+  width: min(100%, 1000px);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4.5rem) 1.25rem 2rem;
+}
+
+.chess-theme .home-header h1 {
+  margin: 0;
+  color: var(--chess-ink);
+  font-size: clamp(2.75rem, 7vw, 5rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  text-align: left;
+}
+
+.chess-theme .home-links {
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+}
+
+.chess-theme .home-links a {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  margin: 0;
+  border: 1px solid var(--chess-line);
+  background: var(--chess-surface);
+}
+
+.chess-theme .home-links a:hover { background: #e0e9dc; }
+.chess-theme .home-links a .link-logo { width: 22px; height: 22px; object-fit: contain; transform: none; }
+
+.chess-theme .experience-section {
+  --experience-text: var(--chess-ink);
+  --experience-muted: var(--chess-muted);
+  --experience-border: var(--chess-line);
+  margin: clamp(1.75rem, 4vw, 3rem) 0 0;
+  padding: clamp(1rem, 3vw, 1.75rem) clamp(1rem, 3vw, 2rem) 0;
+  border: 1px solid var(--chess-line);
+  border-radius: 8px;
+  background: var(--chess-surface);
+}
+
+.chess-theme .experience-heading-row h2,
+.chess-theme .tech-heading h3 { font-size: 1.7rem; }
+.chess-theme .experience-logo { border-color: var(--chess-line); }
+.chess-theme .tech-heading { margin-top: 1.2rem; text-align: left; }
+
+.chess-theme .home > .tech-carousel-container {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--chess-line);
+  border-radius: 8px;
+  background: var(--chess-green);
+  box-shadow: none;
+}
+
+.chess-theme .tech-carousel {
+  --tech-divider: #ffffff40;
+}
+
+.chess-theme .projects,
+.chess-theme .currently-making {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4.5rem) 1.25rem 2rem;
+  text-align: left;
+}
+
+.chess-theme .projects > h2,
+.chess-theme .currently-making > h2,
+.chess-theme .contact > h2 {
+  margin: 0 0 1.5rem;
+  color: var(--chess-ink);
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.chess-theme .projects-list { max-width: none; }
+.chess-theme .currently-making-list { justify-content: flex-start; }
+.chess-theme .currently-making-card { box-sizing: border-box; width: min(100%, 420px); text-align: left; }
+.chess-theme .currently-making-icon { display: none; }
+
+.chess-theme .project-card,
+.chess-theme .currently-making-card {
+  border-top: 3px solid #829588;
+  box-shadow: 0 5px 15px #2238290a;
+}
+
+.chess-theme .project-card:hover,
+.chess-theme .currently-making-card:hover {
+  box-shadow: 0 5px 15px #22382915;
+  transform: none;
+}
+
+.chess-theme .project-card p,
+.chess-theme .currently-making-card p,
+.chess-theme .technologies { color: var(--chess-muted); }
+
+.chess-theme .project-links a { color: var(--chess-green); font-weight: 700; }
+.chess-theme .project-links a:hover { color: var(--chess-brass); }
+
+.chess-theme .contact,
+.chess-theme .about-me {
+  max-width: 960px;
+  width: calc(100% - 2.5rem);
+  box-sizing: border-box;
+  margin: clamp(2rem, 8vw, 6rem) auto 2.5rem;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border: 1px solid var(--chess-line);
+  border-top: 4px solid var(--chess-green);
+  border-radius: 8px;
+  background: var(--chess-surface);
+  box-shadow: 0 10px 30px #2238290d;
+}
+
+.chess-theme .contact > h2 { margin-bottom: 0.7rem; }
+.chess-theme .contact > p { max-width: 38rem; line-height: 1.75; color: var(--chess-muted); }
+.chess-theme .contact-links { flex-direction: row; flex-wrap: wrap; align-items: stretch; gap: 0.65rem; margin-top: 1.5rem; }
+
+.chess-theme .contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--chess-green);
+  border-radius: 5px;
+  background: var(--chess-surface);
+  overflow-wrap: anywhere;
+  font-size: 0.86rem;
+}
+
+.chess-theme .contact-link[href^='mailto:'] { background: var(--chess-green); color: var(--chess-paper); }
+.chess-theme .contact-link:hover { box-shadow: inset 0 0 0 1px currentColor; }
+
+.chess-theme .theme-selector { max-width: 960px; margin-inline: auto; border-color: var(--chess-line); }
+
+.chess-theme .theme-selector button {
+  min-height: 40px;
+  background: var(--chess-surface);
+  color: var(--chess-ink);
+  border-color: var(--chess-line);
+}
+
+.chess-theme .theme-selector button:hover { border-color: var(--chess-green); transform: none; }
+.chess-theme .theme-selector button[aria-pressed='true'] { background: var(--chess-green); color: var(--chess-paper); border-color: var(--chess-green); }
+
+@media (max-width: 600px) {
+  .chess-theme .navbar { padding-inline: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.chess-theme,
+  .chess-theme :where(a, button, .project-card, .currently-making-card) { transition: none; }
+}

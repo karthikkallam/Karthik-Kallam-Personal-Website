@@ -1,6 +1,9 @@
 import React, { useRef, useEffect } from 'react';
 import './Home.css';
 import TCIImage from '../assets/tci-logo.png';
+import SIGImage from '../assets/sig-logo.svg';
+import AkunaImage from '../assets/akuna-logo.svg';
+import OCLCImage from '../assets/oclc-logo.png';
 import { Parallax } from 'react-parallax';
 
 import EmailLogoWhite from '../assets/email-logo-white.png';
@@ -17,7 +20,7 @@ function Home({ theme }) {
   const githubRef = useRef(null);
   const linkedinRef = useRef(null);
 
-  const isLightMode = theme === 'light-mode';
+  const isLightMode = theme === 'light-mode' || theme === 'chess-theme';
   const emailLogo = isLightMode ? EmailLogoBlack : EmailLogoWhite;
   const githubLogo = isLightMode ? GitHubLogoBlack : GitHubLogoWhite;
   const linkedinLogo = isLightMode ? LinkedInLogoBlack : LinkedInLogoWhite;
@@ -33,7 +36,6 @@ function Home({ theme }) {
       <div className="home">
         <div className="home-header" data-aos="fade-up">
           <h1>Karthik Kallam</h1>
-          <p className="centered-title">Software Engineer | Computer Scientist</p>
         </div>
 
         {/* Social Links */}
@@ -44,19 +46,67 @@ function Home({ theme }) {
           <a href="https://github.com/karthikkallam" className="home-link" ref={githubRef}>
             <img src={githubLogo} alt="GitHub Logo" className="link-logo" />
           </a>
-          <a href="https://www.linkedin.com/in/karthik-kallam-057a66191/" target="_blank" rel="noopener noreferrer" className="home-link" ref={linkedinRef}>
+          <a href="https://www.linkedin.com/in/karthikkallam/" target="_blank" rel="noopener noreferrer" className="home-link" ref={linkedinRef}>
             <img src={linkedinLogo} alt="LinkedIn Logo" className="link-logo" />
           </a>
         </div>
 
         {/* Work Experience */}
-        <div className="work-item" data-aos="fade-right">
-          <img src={TCIImage} alt="TCI Logo" className="company-logo" />
-          <div className="work-details">
-            <p className="company-name">Technology Consultants Incorporated</p>
-            <p className="job-title">Software Engineer Intern</p>
+        <section className="experience-section" aria-labelledby="experience-heading">
+          <div className="experience-heading-row">
+            <h2 id="experience-heading">Experience</h2>
           </div>
-        </div>
+          <div className="experience-list">
+            <article className="experience-entry" aria-labelledby="experience-sig">
+              <div className="experience-entry-content">
+                <div className="experience-logo experience-logo--sig">
+                  <img src={SIGImage} alt="Susquehanna International Group (SIG) logo" width="132" height="64" />
+                </div>
+                <div className="experience-position">
+                  <h3 id="experience-sig">Susquehanna International Group (SIG)</h3>
+                  <p className="experience-role">Quantitative Trading Intern</p>
+                </div>
+                <p className="experience-dates">Jun 2026 – Aug 2026</p>
+              </div>
+            </article>
+            <article className="experience-entry" aria-labelledby="experience-akuna">
+              <div className="experience-entry-content">
+                <div className="experience-logo experience-logo--akuna">
+                  <img src={AkunaImage} alt="Akuna Capital logo" width="132" height="64" />
+                </div>
+                <div className="experience-position">
+                  <h3 id="experience-akuna">Akuna Capital</h3>
+                  <p className="experience-role">Quantitative Trading Sneak Peek Intern</p>
+                </div>
+                <p className="experience-dates">Jan 2026</p>
+              </div>
+            </article>
+            <article className="experience-entry" aria-labelledby="experience-oclc">
+              <div className="experience-entry-content">
+                <div className="experience-logo experience-logo--oclc">
+                  <img src={OCLCImage} alt="OCLC logo" width="132" height="64" />
+                </div>
+                <div className="experience-position">
+                  <h3 id="experience-oclc">OCLC</h3>
+                  <p className="experience-role">Software Engineering Intern</p>
+                </div>
+                <p className="experience-dates">May 2025 – Aug 2025</p>
+              </div>
+            </article>
+            <article className="experience-entry" aria-labelledby="experience-tci">
+              <div className="experience-entry-content">
+                <div className="experience-logo experience-logo--tci">
+                  <img src={TCIImage} alt="Technology Consultants Inc. logo" width="132" height="64" />
+                </div>
+                <div className="experience-position">
+                  <h3 id="experience-tci">Technology Consultants Inc.</h3>
+                  <p className="experience-role">Software Engineering Intern</p>
+                </div>
+                <p className="experience-dates">Jun 2024 – Aug 2024</p>
+              </div>
+            </article>
+          </div>
+        </section>
 
         {/* Tech Stack */}
         <div className="tech-heading" data-aos="fade-up">
@@ -65,31 +115,7 @@ function Home({ theme }) {
 
         {/* Tech Carousel Container */}
         <div className="tech-carousel-container" data-aos="fade-up">
-          <TechCarousel
-            techList={[
-              'React',
-              'NextJS',
-              'HTML',
-              'Vite',
-              'JavaScript',
-              'CSS',
-              'Angular',
-              'NodeJS',
-              'Express',
-              'MySQL',
-              'SQL',
-              'Python',
-              'Flask',
-              'Pytorch',
-              'Rust',
-              'Git',
-              'Unity',
-              'C#',
-              'R',
-              'C++',
-              'Java',
-            ]}
-          />
+          <TechCarousel />
         </div>
       </div>
     </Parallax>

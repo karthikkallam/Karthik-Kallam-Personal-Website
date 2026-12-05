@@ -1,0 +1,45 @@
+# Skill marks
+
+Marks are displayed in white by CSS. The `concepts/` folder contains original pictograms for techniques and tools, drawn for this portfolio.
+
+Existing marks remain in the parent icons folder. Sources for the additions:
+
+- [apachespark.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/apachespark.svg)
+- [astro.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/astro.svg)
+- [aws.svg](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/amazonwebservices/amazonwebservices-original.svg)
+- [awslambda.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/icons/awslambda.svg)
+- [boost.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/boost.svg)
+- [cmake.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/cmake.svg)
+- [docker.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/docker.svg)
+- [fastapi.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/fastapi.svg)
+- [firebase.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/firebase.svg)
+- [huggingface.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/huggingface.svg)
+- [javascript.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/javascript.svg)
+- [jenkins.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/jenkins.svg)
+- [jupyter.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/jupyter.svg)
+- [kubernetes.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/kubernetes.svg)
+- [lightgbm.svg](https://raw.githubusercontent.com/lightgbm-org/LightGBM/11f15cac26d2a03fe6730626f704bb25309437e0/docs/logo/LightGBM_logo_no_text.svg)
+- [linux.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/linux.svg)
+- [lua.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/lua.svg)
+- [modelcontextprotocol.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/modelcontextprotocol.svg)
+- [numpy.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/numpy.svg)
+- [nvidia.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/nvidia.svg)
+- [optuna.svg](https://raw.githubusercontent.com/optuna/optuna-dashboard/d40a4e0820033fb44d4c061db36031717a799677/jupyterlab/img/optuna_logo.svg)
+- [oracle.svg](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/oracle/oracle-original.svg)
+- [pandas.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/pandas.svg)
+- [playwright.svg](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/playwright/playwright-original.svg)
+- [pytorch.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/pytorch.svg)
+- [react.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/react.svg)
+- [redis.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/redis.svg)
+- [robloxstudio.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/robloxstudio.svg)
+- [rojo.png](https://raw.githubusercontent.com/rojo-rbx/rojo-brand/master/png/r-logo-square-32.png)
+- [ruby.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/ruby.svg)
+- [scikitlearn.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/scikitlearn.svg)
+- [scipy.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/scipy.svg)
+- [springboot.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/springboot.svg)
+- [trl.png](https://raw.githubusercontent.com/huggingface/trl/c75c3c3e12c79b175cb0ccac9e5c82488c525f70/assets/logo-dark.png)
+- [typescript.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/typescript.svg)
+- [vllm.svg](https://raw.githubusercontent.com/vllm-project/media-kit/79b2ea5db25b723f2d81dae203a87c5b9a076722/vLLM-Logo.svg)
+- [weightsandbiases.svg](https://raw.githubusercontent.com/simple-icons/simple-icons/680495cdc898850080601b3d2231e9b08cf2ccd9/icons/weightsandbiases.svg)
+
+License notices for Simple Icons (CC0), Devicon (MIT), and Rojo (MPL 2.0) are included here. Brand marks belong to their respective owners.

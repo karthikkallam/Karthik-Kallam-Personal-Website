@@ -66,13 +66,6 @@
 }
 
 
-.chess-theme {
-  --background-color: #E9BE77;
-  --text-color: #000000;
-  --highlight-color: #A87B51;
-}
-
-
 .futuristic-theme {
   --background-color: #000000;
   --text-color: #39ff14;
@@ -119,42 +112,6 @@ body {
 .light-mode {
   background-color: #ffffff;
   color: #1d1d1d;
-}
-
-/* Chess Theme */
-.chess-theme {
-  background-color: #E9BE77;
-  background-image: linear-gradient(45deg, #A87B51 25%, transparent 25%),
-                    linear-gradient(-45deg, #A87B51 25%, transparent 25%),
-                    linear-gradient(45deg, transparent 75%, #A87B51 75%),
-                    linear-gradient(-45deg, transparent 75%, #A87B51 75%);
-  background-size: 80px 80px;
-  background-position: 0 0, 0 40px, 40px -40px, -40px 0;
-  color: #fff;
-  cursor: url('./assets/icons/bishop.png') 12 12, auto; 
-}
-
-/* Chess Theme Navigation Bar */
-.chess-theme nav {
-  background-image: linear-gradient(45deg, #000 25%, transparent 25%),
-                    linear-gradient(-45deg, #000 25%, transparent 25%),
-                    linear-gradient(45deg, transparent 75%, #000 75%),
-                    linear-gradient(-45deg, transparent 75%, #000 75%);
-  background-size: 40px 40px;
-  background-position: 0 0, 0 20px, 20px -20px, -20px 0;
-}
-
-.chess-theme nav a {
-  color: #fff; 
-}
-
-.chess-theme nav a:hover {
-  color: #ffa500; 
-}
-
-/* Chess Theme Sound Effect Class */
-.chess-sound {
-  cursor: pointer;
 }
 
 /* Futuristic Game Theme */
@@ -339,28 +296,35 @@ nav a, footer a, .contact-form input, .contact-form textarea {
   font-family: 'Poppins', sans-serif;
 }
 
-/* Theme Selector Buttons */
+/* Theme controls stay in document flow so they never cover content. */
 .theme-selector {
-  position: fixed;
-  bottom: 15px;
-  right: 15px;
   display: flex;
-  flex-direction: column;
-  gap: 10px;
-  z-index: 1000;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 1rem auto 2rem;
+  padding: 1.5rem 1rem 0;
+  max-width: 960px;
+  border-top: 1px solid #ffffff20;
 }
 
 .theme-selector button {
   font-family: 'Poppins', sans-serif;
-  background-color: #444;
+  font-size: 0.8rem;
+  background-color: #303030;
   color: #fff;
-  border: none;
+  border: 1px solid #555;
+  border-radius: 6px;
   padding: 8px 12px;
   cursor: pointer;
-  border-radius: 5px;
-  transition: background-color 0.3s ease;
 }
 
-.theme-selector button:hover {
-  background-color: #666;
+.theme-selector button:hover,
+.theme-selector button:focus-visible {
+  background-color: #444;
+  border-color: #ff947f;
+}
+
+.theme-selector button[aria-pressed='true'] {
+  border-color: #ff947f;
 }
