@@ -133,7 +133,7 @@ body.chess-theme [data-aos][data-aos] {
 .chess-theme .experience-heading-row h2,
 .chess-theme .tech-heading h3 { font-size: 1.7rem; }
 .chess-theme .experience-logo { border-color: var(--chess-line); }
-.chess-theme .tech-heading { margin-top: 1.2rem; text-align: left; }
+.chess-theme .tech-heading { margin-top: 0.85rem; text-align: left; }
 
 .chess-theme .home > .tech-carousel-container {
   width: 100%;
